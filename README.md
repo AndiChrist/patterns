@@ -69,6 +69,7 @@ Eine kleine Sammlung von Entwurfsmustern, für meinen Hausgebrauch.
 
 - 🦠 [Messaging Mapper](patterns/src/main/java/io/github/andichrist/messagingPatterns/messagingMapper)
 - 🦠 [Message](patterns/src/main/java/io/github/andichrist/messagingPatterns/message)
+- 🦠 [Message Broker](patterns/src/main/java/io/github/andichrist/messagingPatterns/messageBroker)
 
 ## Sonstige
 
