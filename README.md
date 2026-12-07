@@ -77,6 +77,7 @@ Eine kleine Sammlung von Entwurfsmustern, für meinen Hausgebrauch.
 - [Wiederholung mit Backoff (Retry)](patterns/src/main/java/io/github/andichrist/microservices/retry)
 - 🧩 [Event Sourcing](patterns/src/main/java/io/github/andichrist/microservices/eventSourcing)
 - 🧩 [Command-Query Responsibility Segregation (CQRS)](patterns/src/main/java/io/github/andichrist/microservices/cqrs) — aufbauend auf Event Sourcing
+- 🧩 [Saga (Orchestrierung)](patterns/src/main/java/io/github/andichrist/microservices/saga)
 
 ## Sonstige
 
