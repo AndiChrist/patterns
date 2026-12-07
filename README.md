@@ -75,7 +75,8 @@ Eine kleine Sammlung von Entwurfsmustern, für meinen Hausgebrauch.
 - 🧯 [Schutzschalter (Circuit Breaker)](patterns/src/main/java/io/github/andichrist/microservices/circuitBreaker)
 - 🧯 [Schott (Bulkhead)](patterns/src/main/java/io/github/andichrist/microservices/bulkhead)
 - [Wiederholung mit Backoff (Retry)](patterns/src/main/java/io/github/andichrist/microservices/retry)
-- 🧩 [Command-Query Responsibility Segregation (CQRS)](patterns/src/main/java/io/github/andichrist/microservices/cqrs)
+- 🧩 [Event Sourcing](patterns/src/main/java/io/github/andichrist/microservices/eventSourcing)
+- 🧩 [Command-Query Responsibility Segregation (CQRS)](patterns/src/main/java/io/github/andichrist/microservices/cqrs) — aufbauend auf Event Sourcing
 
 ## Sonstige
 
