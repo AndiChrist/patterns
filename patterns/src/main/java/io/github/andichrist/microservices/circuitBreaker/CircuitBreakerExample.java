@@ -1,9 +1,9 @@
 package io.github.andichrist.microservices.circuitBreaker;
 
-import java.time.Clock;
+import io.github.andichrist.microservices.support.SettableClock;
+
 import java.time.Duration;
 import java.time.Instant;
-import java.time.ZoneId;
 
 import static java.lang.System.out;
 
@@ -75,31 +75,6 @@ public class CircuitBreakerExample {
       out.printf("%-9s -> Fallback: Bestand unbekannt (Breaker: %s)%n", label, breaker.state());
     } catch (IllegalStateException e) {
       out.printf("%-9s -> Fehler: %s (Breaker: %s)%n", label, e.getMessage(), breaker.state());
-    }
-  }
-
-  /** Eine Uhr, die nur weiterläuft, wenn man sie vorstellt. */
-  static final class SettableClock extends Clock {
-    private Instant now;
-
-    SettableClock(Instant start) {
-      this.now = start;
-    }
-
-    void advance(Duration duration) {
-      now = now.plus(duration);
-    }
-
-    @Override public Instant instant() {
-      return now;
-    }
-
-    @Override public ZoneId getZone() {
-      return ZoneId.of("UTC");
-    }
-
-    @Override public Clock withZone(ZoneId zone) {
-      return this;
     }
   }
 }

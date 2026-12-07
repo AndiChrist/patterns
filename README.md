@@ -80,6 +80,7 @@ Eine kleine Sammlung von Entwurfsmustern, für meinen Hausgebrauch.
 - 🧩 [Saga (Orchestrierung)](patterns/src/main/java/io/github/andichrist/microservices/saga)
 - [Event-Driven Architecture (Choreografie)](patterns/src/main/java/io/github/andichrist/microservices/eventDriven) — derselbe Bestellablauf wie die Saga, ohne Orchestrator
 - 🧩 [Würgefeige (Strangler Fig)](patterns/src/main/java/io/github/andichrist/microservices/stranglerFig)
+- 🧩 [Service Discovery (client-seitig)](patterns/src/main/java/io/github/andichrist/microservices/serviceDiscovery)
 
 ## Sonstige
 

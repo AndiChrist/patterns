@@ -1,7 +1,7 @@
 package io.github.andichrist.microservices.circuitBreaker;
 
 import io.github.andichrist.microservices.circuitBreaker.CircuitBreaker.State;
-import io.github.andichrist.microservices.circuitBreaker.CircuitBreakerExample.SettableClock;
+import io.github.andichrist.microservices.support.SettableClock;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 
