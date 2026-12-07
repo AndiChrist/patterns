@@ -1,4 +1,4 @@
-package io.github.andichrist.objectRelationalMapping.cqrs;
+package io.github.andichrist.microservices.cqrs;
 
 // Befehlsmodell
 class CommandModel {

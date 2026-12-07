@@ -62,7 +62,6 @@ Eine kleine Sammlung von Entwurfsmustern, für meinen Hausgebrauch.
 - 🛟 [Inheritance Mapper](patterns/src/main/java/io/github/andichrist/objectRelationalMapping/inheritanceMapper)
 - 🛟 [Dependent Mapping](patterns/src/main/java/io/github/andichrist/objectRelationalMapping/dependentMapping)
 - 🛟 [Query Object](patterns/src/main/java/io/github/andichrist/objectRelationalMapping/queryObject)
-- 🛟 [Command-Query Responsibility Segregation (CQRS)](patterns/src/main/java/io/github/andichrist/objectRelationalMapping/cqrs)
 
 ## Nachrichtenübermittlungsmuster (Messaging Patterns)
 ### Enterprise Integration Patterns
@@ -70,6 +69,13 @@ Eine kleine Sammlung von Entwurfsmustern, für meinen Hausgebrauch.
 - 🦠 [Messaging Mapper](patterns/src/main/java/io/github/andichrist/messagingPatterns/messagingMapper)
 - 🦠 [Message](patterns/src/main/java/io/github/andichrist/messagingPatterns/message)
 - 🦠 [Message Broker](patterns/src/main/java/io/github/andichrist/messagingPatterns/messageBroker)
+
+## Microservice- und Resilienzmuster (Microservice & Resilience Patterns)
+
+- 🧯 [Schutzschalter (Circuit Breaker)](patterns/src/main/java/io/github/andichrist/microservices/circuitBreaker)
+- 🧯 [Schott (Bulkhead)](patterns/src/main/java/io/github/andichrist/microservices/bulkhead)
+- [Wiederholung mit Backoff (Retry)](patterns/src/main/java/io/github/andichrist/microservices/retry)
+- 🧩 [Command-Query Responsibility Segregation (CQRS)](patterns/src/main/java/io/github/andichrist/microservices/cqrs)
 
 ## Sonstige
 
@@ -144,6 +150,10 @@ Eine kleine Sammlung von Entwurfsmustern, für meinen Hausgebrauch.
 ⚙️ : Stuart Sierra - Functional Design Patterns
 
 🦠 : Gregor Hohpe, Bobby Woolf: Enterprise Integration Patterns: Designing, Building, and Deploying Messaging Solutions
+
+🧯 : Michael T. Nygard: Release It! Design and Deploy Production-Ready Software
+
+🧩 : Chris Richardson: Microservices Patterns (https://microservices.io)
 
 ---
 

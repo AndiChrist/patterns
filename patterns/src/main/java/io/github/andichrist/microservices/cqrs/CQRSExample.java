@@ -1,4 +1,4 @@
-package io.github.andichrist.objectRelationalMapping.cqrs;
+package io.github.andichrist.microservices.cqrs;
 
 /*
  Das Muster "Command-Query Responsibility Segregation" (CQRS) ist ein Architekturmuster, das darauf
