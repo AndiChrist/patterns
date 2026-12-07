@@ -78,6 +78,7 @@ Eine kleine Sammlung von Entwurfsmustern, für meinen Hausgebrauch.
 - 🧩 [Event Sourcing](patterns/src/main/java/io/github/andichrist/microservices/eventSourcing)
 - 🧩 [Command-Query Responsibility Segregation (CQRS)](patterns/src/main/java/io/github/andichrist/microservices/cqrs) — aufbauend auf Event Sourcing
 - 🧩 [Saga (Orchestrierung)](patterns/src/main/java/io/github/andichrist/microservices/saga)
+- [Event-Driven Architecture (Choreografie)](patterns/src/main/java/io/github/andichrist/microservices/eventDriven) — derselbe Bestellablauf wie die Saga, ohne Orchestrator
 
 ## Sonstige
 
